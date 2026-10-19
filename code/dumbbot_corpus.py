@@ -1,0 +1,2 @@
+DIALOGUES = {}
+SENTENCES = {}
